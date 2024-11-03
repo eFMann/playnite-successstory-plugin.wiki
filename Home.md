@@ -13,4 +13,4 @@ This fork focuses on improving Steam emulator achievement support and adding Xbo
   * Automatic achievement tracking support
 
 ### Optional Tools
-* [Achievements Watcher](link) - Recommended for real-time notifications
+* [Achievements Watcher](https://github.com/xan105/Achievement-Watcher) - Recommended for real-time notifications
