@@ -56,11 +56,10 @@ In this case:
 ## Troubleshooting
 
 * If achievements don't appear after refresh, check if:
-  * The game exists on Steam
-  * Your achievement files are in the correct location
   * You need to use Force Steam AppID
+  * The game supports achievements on Steam. 
+  * Your achievement files are in the correct location  
 
 * For custom achievement paths:
-  * Ensure the folder contains valid achievement data
-  * Check file permissions
+  * Ensure the folder contains valid achievement data  
   * Verify the emulator is supported
