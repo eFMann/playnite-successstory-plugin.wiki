@@ -2,6 +2,7 @@
 
 ## Supported Emulators
 * Goldberg
+* GSE
 * Rune
 * Empress 
 * OnlineFix
@@ -16,20 +17,20 @@ First, you'll need to configure Steam achievements in SuccessStory:
 
 1. Go to **Add-ons > Generic > SuccessStory**
 2. Enable "Steam achievements"
-3. Authenticate your Steam account
+3. Go to **Add-ons > Generic > SuccessStory > Libraries**
+4. Authenticate your Steam account
 4. Add your Steam API key
 5. Enable "Is Private" in account settings
 
 ![Steam Libraries settings](https://github.com/user-attachments/assets/89b20d15-fbbf-4ad8-a86f-67d6349c2de0)
 
 ### 2. Enable Local Achievement Tracking
-Enable local achievement tracking for emulator support:
+Enable local achievement tracking for Steam Emulator support:
 
-1. In the same settings panel, enable "Enable Local"
+1. Go back to **Add-ons > Generic > SuccessStory** and tick "Enable Local"
 2. By default, SuccessStory will scan the default directories for achievements
-3. You can set custom paths if your achievements are stored elsewhere
-
 ![Already added Paths](https://github.com/user-attachments/assets/880efe89-2f09-4df2-ba74-e3e781d79b46)
+3. You can set custom paths if your achievements are stored elsewhere
 ![custom paths](https://github.com/user-attachments/assets/c8dfe970-b5f4-43a0-9c34-74f93e7f9ec5)
 
 
