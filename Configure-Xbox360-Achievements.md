@@ -16,5 +16,5 @@ First-time implementation of Xbox 360 achievements through Xenia Canary emulator
 * Real-time achievement tracking
 * Achievement notifications via Xenia Canary Emu
 
-## Credits
-Lastly want to say a huge thanks to @Koriebonx98 for sharing his PowerShell scripts. Without his early implementation this would've never been possible. 
+### Special Thanks
+A huge thank you to @korieboNx98 for providing the foundational PowerShell scripts that made Xbox 360 achievement support possible. His early implementation was key in bringing this feature to life.
