@@ -43,7 +43,7 @@ After setting up, refresh your games to start tracking achievements:
 ### 4. Force Steam AppID (When Needed)
 If a game shows no achievements (not even 0/X), you might need to set the AppID manually:
 
-[Image: Show Hades II with no achievement count]
+![lotf no ach](https://github.com/user-attachments/assets/35e3fc07-4a53-4c8b-ad1f-319a891bb2df)
 
 In this case:
 1. Right-click the game
@@ -51,7 +51,7 @@ In this case:
 3. Enter the correct Steam AppID
 4. Refresh the game data
 
-[Image: Show achievements appearing after AppID is set]
+![lotf 3 ach](https://github.com/user-attachments/assets/e172ec26-5be6-468f-a831-c57cf84053e9)
 
 ## Troubleshooting
 
