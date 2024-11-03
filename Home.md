@@ -1,5 +1,3 @@
-# Home
-
 This fork focuses on improving Steam emulator achievement support and adding Xbox 360 achievement compatibility. For general SuccessStory documentation, please visit the [main project wiki](link-to-main-wiki).
 
 ## Navigation
