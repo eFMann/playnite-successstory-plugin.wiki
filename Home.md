@@ -4,13 +4,13 @@ This fork focuses on improving Steam emulator achievement support and adding Xbo
 
 ### Key Features
 * [Configure Steam Emulators](Configure-Steam-Emulators)
-  * Support for Rune, Empress, OnlineFix, Codex, Goldberg, SSE, and Ali213
-  * Automatic AppID detection
+  * Support for Rune, Empress, OnlineFix, Codex, Goldberg, GSE, SSE, and Ali213
+  * Force Steam AppID
   * Custom achievement folder paths
 
 * [Configure Xbox360 Achievements](Configure-Xbox360-Achievements)
   * First-time implementation with Xenia Canary
-  * Achievement tracking support
+  * Automatic achievement tracking support
 
 ### Optional Tools
 * [Achievements Watcher](link) - Recommended for real-time notifications
