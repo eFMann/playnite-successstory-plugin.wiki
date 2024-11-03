@@ -14,7 +14,6 @@ First-time implementation of Xbox 360 achievements through Xenia Canary emulator
 
 ## Supported Features
 * Real-time achievement tracking
-* Achievement progress monitoring
 * Achievement notifications via Xenia Canary Emu
 
 ## Credits
