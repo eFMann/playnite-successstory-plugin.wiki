@@ -1,5 +1,3 @@
-# Configure Xbox360 Achievements
-
 ## Overview
 First-time implementation of Xbox 360 achievements through Xenia Canary emulator.
 
