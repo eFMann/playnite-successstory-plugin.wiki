@@ -1,0 +1,1 @@
+This fork focuses on improving Steam emulator achievement support and adding Xbox 360 achievement compatibility. For general SuccessStory documentation, please visit the [main project wiki](https://github.com/eFMann/playnite-successstory-plugin/wiki/link-to-main-wiki).
