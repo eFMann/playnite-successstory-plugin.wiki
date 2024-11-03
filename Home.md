@@ -5,5 +5,5 @@ This fork focuses on improving Steam emulator achievement support and adding Xbo
 * [Configure Steam Emulators](Configure-Steam-Emulators)
 * [Configure Xbox360 Achievements](Configure-Xbox360-Achievements)
 
-## Optional Tools - RECOMMENDED 
+## Optional Tools
 * [Achievements Watcher](https://github.com/xan105/Achievement-Watcher) - Recommended for real-time notifications
