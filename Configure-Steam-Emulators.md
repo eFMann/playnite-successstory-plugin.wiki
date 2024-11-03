@@ -29,10 +29,9 @@ Enable local achievement tracking for Steam Emulator support:
 
 1. Go back to **Add-ons > Generic > SuccessStory** and tick "Enable Local"
 2. By default, SuccessStory will scan the default directories for achievements
-![Already added Paths](https://github.com/user-attachments/assets/880efe89-2f09-4df2-ba74-e3e781d79b46)
+![Untitled design (1)](https://github.com/user-attachments/assets/9eb106ef-4a17-4e75-a7b9-929dddf10105)
 3. You can set custom paths if your achievements are stored elsewhere
-![custom paths](https://github.com/user-attachments/assets/c8dfe970-b5f4-43a0-9c34-74f93e7f9ec5)
-
+![Untitled design](https://github.com/user-attachments/assets/23a38a90-f8ac-4882-ba82-1b5a377b1e12)
 
 ### 3. Refresh Your Games
 After setting up, refresh your games to start tracking achievements:
