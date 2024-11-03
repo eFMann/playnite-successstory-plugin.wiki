@@ -22,7 +22,7 @@ First, you'll need to configure Steam achievements in SuccessStory:
 4. Add your Steam API key
 5. Enable "Is Private" in account settings
 
-![Untitled design (2)](https://github.com/user-attachments/assets/1f535cd5-b0d4-4a88-8b1c-94259e581c6a)
+![Untitled design (3)](https://github.com/user-attachments/assets/5a259515-2ea3-4fb2-b286-caac333c80aa)
 
 ### 2. Enable Local Achievement Tracking
 Enable local achievement tracking for Steam Emulator support:
