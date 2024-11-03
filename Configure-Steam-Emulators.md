@@ -29,7 +29,10 @@ Enable local achievement tracking for emulator support:
 2. By default, SuccessStory will scan the default directories for achievements
 3. You can set custom paths if your achievements are stored elsewhere
 
-[Image: Show Enable Local setting and custom paths section]
+![
+![custom paths](https://github.com/user-attachments/assets/c8dfe970-b5f4-43a0-9c34-74f93e7f9ec5)
+Already added Paths](https://github.com/user-attachments/assets/880efe89-2f09-4df2-ba74-e3e781d79b46)
+
 
 ### 3. Refresh Your Games
 After setting up, refresh your games to start tracking achievements:
