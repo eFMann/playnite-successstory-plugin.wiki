@@ -1,12 +1,10 @@
-# Configure Steam Emulators
-
 ## Supported Emulators
 * Goldberg
 * GSE
-* Rune
-* Empress 
-* OnlineFix
 * Codex
+* Rune
+* OnlineFix
+* Empress 
 * SSE
 * Ali213
 
