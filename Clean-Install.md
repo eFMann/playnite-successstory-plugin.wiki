@@ -11,5 +11,5 @@ A clean installation is strongly recommended when upgrading to this fork to ensu
 ![Untitled design](https://github.com/user-attachments/assets/8b82b29f-c1d5-49f4-b3e1-8f2b4a989241)
 
 3. Install the latest release:
-   - Download and Install the latest Release from the [eFMann: releases page](https://github.com/eFMann/playnite-successstory-plugin/releases)
+   - Download and Install the latest Release from [eFMann: releases page](https://github.com/eFMann/playnite-successstory-plugin/releases)
    
