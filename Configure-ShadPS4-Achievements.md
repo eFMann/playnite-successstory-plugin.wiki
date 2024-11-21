@@ -29,6 +29,6 @@ Now you can scan for your PS4 games with ShadPS4 emulator, same as you would wit
 3. Go to Add Game > Emulated Game > Add Scanner 
 ![Untitled design (3)](https://github.com/user-attachments/assets/00aeb3d4-4451-4fcf-a0b4-2d2934c70307)
 4. **Scan with Emulator:** ShadPS4, select where your PS4 games have been unpacked, and press **Start Scan**. 
-![Untitled design (3)](https://github.com/user-attachments/assets/543f9b75-0232-489a-9cb9-2283d28104d0)
+![Untitled design (4)](https://github.com/user-attachments/assets/c28ce662-ba74-48e9-b9fd-bf4c91ce8f17)
 5. Add your games
 
