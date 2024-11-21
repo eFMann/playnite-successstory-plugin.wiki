@@ -19,4 +19,7 @@ General Window Settings
 * Arguments: "{ImagePath}"
 * Working Directory: {EmulatorDir}
 * Supported File Types: bin
-![Untitled design (1)](https://github.com/user-attachments/assets/c48208db-b3c2-42ac-9038-287a7f1ae8c2)
+
+![Untitled design (2)](https://github.com/user-attachments/assets/3d603054-21f7-4a7b-a2a3-a7823592f951)
+
+
