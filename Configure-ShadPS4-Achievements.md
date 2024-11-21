@@ -13,7 +13,7 @@ First you need to manually add ShadPS4 Emulator to Playnite
 * **Installation Folder:** folder path where your shadps4.exe is located
 * **Emulator Specification:** None
 
-- General Window Settings
+***General Window Settings***
 
 * **Name:** Call it whatever you like.
 * **Supported Platforms:** Sony Playstation 4
@@ -24,4 +24,11 @@ First you need to manually add ShadPS4 Emulator to Playnite
 
 ![Untitled design (2)](https://github.com/user-attachments/assets/3d603054-21f7-4a7b-a2a3-a7823592f951)
 
+Now you can scan for your PS4 games with ShadPS4 emulator, same as you would with RPCS3
+
+3. Go to Add Game > Emulated Game > Add Scanner 
+![Untitled design (3)](https://github.com/user-attachments/assets/00aeb3d4-4451-4fcf-a0b4-2d2934c70307)
+4. **Scan with Emulator:** ShadPS4, select where your PS4 games have been unpacked, and press **Start Scan**. 
+![Untitled design (3)](https://github.com/user-attachments/assets/543f9b75-0232-489a-9cb9-2283d28104d0)
+5. Add your games
 
