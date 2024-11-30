@@ -17,7 +17,7 @@ First you need to manually add ShadPS4 Emulator to Playnite
 * **Name:** Call it whatever you like.
 * **Supported Platforms:** Sony Playstation 4
 * **Executable:** Select your shadps4.exe
-* **Arguments:** "{ImagePath}"
+* **Arguments:** -g "{ImagePath}"
 * **Working Directory:** {EmulatorDir}
 * **Supported File Types:** bin
 
